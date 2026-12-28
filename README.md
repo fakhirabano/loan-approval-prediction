@@ -65,3 +65,7 @@ requirements.txt           Python packages
 - The dataset is small (614 applications), and the test set has only 123.
 - It records past decisions, so a model can learn any bias in them. The features include gender and marital status, which should not be used in a real lending decision without a fairness and legal review.
 - The findings show what helps prediction in this dataset, not what causes a loan to be approved.
+
+## Use of AI tools
+
+I used AI tools to help resolve errors and work through problems in the code, and to prepare this documentation. I reviewed the results and take responsibility for my contributions.
